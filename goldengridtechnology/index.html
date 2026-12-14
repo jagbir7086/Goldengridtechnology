@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Grid Technology | Future of Software</title>
+    <meta name="description"
+        content="Golden Grid Technology - Engineering the Future with Precision. Web Development, Cloud Solutions, and AI Integration.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #030014; z-index: 9999; display: flex; justify-content: center; align-items: center;">
+        <div class="loader-content" style="text-align: center;">
+            <img src="assets/logo.svg" alt="Loader Logo" style="width: 60px; margin-bottom: 20px;">
+            <span class="loader-text"
+                style="font-family: 'Space Grotesk', sans-serif; font-size: 2.5rem; font-weight: 700; color: white;">Golden<span
+                    style="color: #0ea5e9;">Grid</span></span>
+            <div class="loader-bar"
+                style="width: 200px; height: 2px; background: rgba(255,255,255,0.1); margin: 1rem auto; overflow: hidden; position: relative;">
+                <div
+                    style="width: 100%; height: 100%; background: #0ea5e9; animation: load 1.5s ease-in-out forwards; transform-origin: left; transform: scaleX(0);">
+                </div>
+            </div>
+            <style>
+                @keyframes load {
+                    to {
+                        transform: scaleX(1);
+                    }
+                }
+            </style>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="Golden Grid Logo" style="height: 32px; width: 32px;">
+                Golden<span>Grid</span>
+            </a>
+            <nav class="nav">
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="btn btn-outline btn-sm">Contact</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content (Bento Grid) -->
+    <main class="container main-grid">
+
+        <!-- Grid Item 1: Hero Main -->
+        <div class="card hero-card" style="background-image: url('assets/hero-bg.png');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="tag"
+                    style="margin-bottom: 1rem; display: inline-block; background: rgba(14, 165, 233, 0.2); color: #7dd3fc; border-color: rgba(14, 165, 233, 0.4);">Pioneering
+                    Quality</span>
+                <h1>Engineering the <br>Digital Future.</h1>
+                <p>We build scalable, high-performance web solutions for tomorrow's businesses. Experience the perfect
+                    fusion of aesthetics and engineering.</p>
+                <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+                    <a href="#contact" class="btn btn-primary">Start Project</a>
+                    <a href="#work" class="btn btn-outline">View Portfolio</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Item 2: Stat/Social Proof -->
+        <div class="card stat-card">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Client Satisfaction Rating</div>
+        </div>
+
+        <!-- Grid Item 3: Service Highlight (Web) -->
+        <div class="card service-card">
+            <div class="icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+            </div>
+            <div>
+                <h3>Web Apps</h3>
+                <p>React, Next.js, and Node.js solutions built for scale.</p>
+            </div>
+        </div>
+
+        <!-- Grid Item 4: Service Highlight (Cloud) -->
+        <div class="card service-card">
+            <div class="icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                        d="M17.5 19c0-1.7-1.3-3-3-3h-1.1c-.1-2.6-2.2-4.7-4.8-4.7-2.3 0-4.2 1.7-4.7 3.9C2.2 15.7 1 17.1 1 18.8c0 2 1.6 3.7 3.6 3.7h13.3c1.9 0 3.6-1.7 3.6-3.7-.1-.1 0 0-.4.2z">
+                    </path>
+                </svg>
+            </div>
+            <div>
+                <h3>Cloud Infra</h3>
+                <p>AWS & Azure architecture.</p>
+            </div>
+        </div>
+
+        <!-- Grid Item 5: Tech Stack -->
+        <div class="card tech-card">
+            <h3>Powered by Modern Tech</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 1rem;">Our stack is chosen for speed and reliability.</p>
+            <div class="tag-container">
+                <span class="tag">React</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">AWS</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Tailwind</span>
+                <span class="tag">GraphQL</span>
+            </div>
+        </div>
+
+        <!-- Grid Item 6: About Snippet -->
+        <div class="card about-card">
+            <div style="z-index: 2;">
+                <h2>Why GoldenGrid?</h2>
+                <p>We combine massive aesthetic precision with code robustness. Our grid is your foundation for success.
+                </p>
+            </div>
+        </div>
+
+        <!-- Grid Item 7: Contact CTA -->
+        <div class="card contact-card">
+            <div>
+                <h2>Ready to Scale?</h2>
+                <p style="color: rgba(255,255,255,0.8);">Let's build something extraordinary together.</p>
+            </div>
+            <a href="mailto:hello@goldengrid.tech" class="btn">Get in touch</a>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2025 Golden Grid Technology. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

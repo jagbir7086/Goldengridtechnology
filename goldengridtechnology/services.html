@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Golden Grid Technology</title>
+    <meta name="description"
+        content="Our premium services: Web Development, Mobile Apps, Cloud Solutions, and AI Integration.">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+
+    <div id="preloader"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #030014; z-index: 9999; display: flex; justify-content: center; align-items: center;">
+        <div class="loader-content" style="text-align: center;">
+            <img src="assets/logo.svg" alt="Loader Logo" style="width: 60px; margin-bottom: 20px;">
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="Golden Grid Logo" style="height: 32px; width: 32px;">
+                Golden<span>Grid</span>
+            </a>
+            <nav class="nav">
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="btn btn-outline btn-sm">Contact</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 10rem;">
+
+        <div class="services-section-header">
+            <span class="tag"
+                style="margin-bottom: 1.5rem; display: inline-block; background: rgba(168, 85, 247, 0.2); color: #c084fc; border-color: rgba(168, 85, 247, 0.4);">Our
+                Expertise</span>
+            <h1>Comprehensive <span class="text-gradient">Digital Solutions</span></h1>
+            <p style="margin: 0 auto;">From concept to scale, we engineer robust software ecosystems tailored to your
+                business goals.</p>
+        </div>
+
+        <div class="feature-grid">
+            <!-- Service 1 -->
+            <div class="feature-card">
+                <div class="icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                </div>
+                <h3>Web Applications</h3>
+                <p>Full-stack solutions using React, Next.js, and Node.js. We build scalable, high-performance web apps
+                    tailored to your business logic.</p>
+                <div class="tag-container" style="margin-top: 1.5rem;">
+                    <span class="tag">Next.js</span>
+                    <span class="tag">React</span>
+                    <span class="tag">PostgreSQL</span>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="feature-card">
+                <div class="icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                    </svg>
+                </div>
+                <h3>Mobile Development</h3>
+                <p>Native and cross-platform mobile apps using Flutter and React Native. Seamless experiences on iOS and
+                    Android with unified codebases.</p>
+                <div class="tag-container" style="margin-top: 1.5rem;">
+                    <span class="tag">Flutter</span>
+                    <span class="tag">iOS</span>
+                    <span class="tag">Android</span>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="feature-card">
+                <div class="icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M17.5 19c0-1.7-1.3-3-3-3h-1.1c-.1-2.6-2.2-4.7-4.8-4.7-2.3 0-4.2 1.7-4.7 3.9C2.2 15.7 1 17.1 1 18.8c0 2 1.6 3.7 3.6 3.7h13.3c1.9 0 3.6-1.7 3.6-3.7-.1-.1 0 0-.4.2z">
+                        </path>
+                    </svg>
+                </div>
+                <h3>Cloud Infrastructure</h3>
+                <p>AWS, Azure, and Google Cloud architecture. We ensure your infrastructure is secure, scalable, and
+                    cost-effective through IaC.</p>
+                <div class="tag-container" style="margin-top: 1.5rem;">
+                    <span class="tag">AWS</span>
+                    <span class="tag">Terraform</span>
+                    <span class="tag">Docker</span>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="feature-card">
+                <div class="icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                </div>
+                <h3>AI & Machine Learning</h3>
+                <p>Integrate cutting-edge AI models to automate processes, analyze market data, and enhance user
+                    engagement via predictive algorithms.</p>
+                <div class="tag-container" style="margin-top: 1.5rem;">
+                    <span class="tag">Python</span>
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">OpenAI API</span>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="feature-card">
+                <div class="icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>Crafting intuitive and immersive user interfaces that not only look beautiful but drive conversion
+                    and user retention.</p>
+                <div class="tag-container" style="margin-top: 1.5rem;">
+                    <span class="tag">Figma</span>
+                    <span class="tag">Protopie</span>
+                    <span class="tag">User Testing</span>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="feature-card">
+                <div class="icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                </div>
+                <h3>DevOps & CI/CD</h3>
+                <p>Streamlined deployment pipelines to ensure your code is shipped safely, quickly, and reliably with
+                    zero downtime.</p>
+                <div class="tag-container" style="margin-top: 1.5rem;">
+                    <span class="tag">GitHub Actions</span>
+                    <span class="tag">Jenkins</span>
+                    <span class="tag">Kubernetes</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CTA -->
+        <div class="card contact-card" style="margin-top: 4rem; grid-column: auto;">
+            <div>
+                <h2>Need a custom solution?</h2>
+                <p style="color: rgba(255,255,255,0.9);">We specialize in solving complex engineering challenges.</p>
+            </div>
+            <a href="contact.html" class="btn">Let's Talk</a>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2025 Golden Grid Technology. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
